@@ -4,7 +4,9 @@ export default function Home() {
   return (
     <div>
       <main>
-        <div></div>
+        <div>
+          <h1>title</h1>
+        </div>
       </main>
     </div>
   );
