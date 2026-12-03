@@ -1,20 +1,18 @@
-interface IProducts {
-  params :  ,
-  searchParams : 
+interface IProductsProps {
+  params: Promise<{ id: string }>;
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }
 
+const Bag = async (props: IProductsProps) => {
+  const { id } = await props.params;
 
-
-
-
-const bage = (props) => {
-  console.log(props);
+  console.log(id);
 
   return (
     <>
-      <h1>bag</h1>
+      <h1>Bag</h1>
     </>
   );
 };
 
-export default bage;
+export default Bag;
