@@ -1,5 +1,5 @@
-import Upbox1 from "../components/UpBox1";
-import DownBox1 from "../components/DownBox1";
+import Upbox1 from "./components/UpBox1";
+import DownBox1 from "./components/DownBox1";
 
 function App() {
   return (
