@@ -1,3 +1,12 @@
+interface IProducts {
+  params :  ,
+  searchParams : 
+}
+
+
+
+
+
 const bage = (props) => {
   console.log(props);
 
