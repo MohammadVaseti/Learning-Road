@@ -1,4 +1,7 @@
+import { useSelector } from "react-redux";
+
 const UpBox3 = () => {
+  const counter = useSelector();
   return (
     <>
       <h1>upbox3</h1>
