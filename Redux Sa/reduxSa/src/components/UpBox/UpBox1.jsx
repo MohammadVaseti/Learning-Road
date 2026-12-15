@@ -1,4 +1,4 @@
-import UpBox2 from "./component/UpBox/UpBox2";
+import UpBox2 from "./UpBox2";
 
 const UpBox1 = () => {
   return (
