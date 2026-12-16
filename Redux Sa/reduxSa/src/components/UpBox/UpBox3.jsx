@@ -10,7 +10,7 @@ const UpBox3 = () => {
       <h1>upbox3</h1>
       <button
         onClick={() => {
-          dispatch(counterSlice.actions.inc);
+          dispatch(counterSlice.actions.inc());
         }}
       >
         inc
