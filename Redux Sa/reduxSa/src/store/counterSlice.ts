@@ -5,7 +5,9 @@ export const counterSlice = createSlice({
   initialState: {
     value: 2,
   },
-  reducers: {},
+  reducers: {
+    inc : ()=>
+  },
 });
 
 export default counterSlice.reducer;
