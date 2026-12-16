@@ -1,8 +1,12 @@
+import { useDispatch, useSelector } from "react-redux";
+
 const DownBox3 = () => {
+  const counter = useSelector((state) => state.counter.value);
   return (
     <>
       <h1>downbox3</h1>
-      <p>counter : 0</p>
+
+      <p>counter : {counter}</p>
     </>
   );
 };
