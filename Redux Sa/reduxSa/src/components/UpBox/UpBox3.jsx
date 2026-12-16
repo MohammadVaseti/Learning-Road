@@ -1,4 +1,5 @@
 import { useDispatch, useSelector } from "react-redux";
+import { counterSlice } from "../../store/counterSlice";
 
 const UpBox3 = () => {
   const counter = useSelector((state) => state.counter.value);
@@ -7,7 +8,13 @@ const UpBox3 = () => {
   return (
     <>
       <h1>upbox3</h1>
-      <button>inc</button>
+      <button
+        onClick={() => {
+          dispatch(counterSlice.actions.inc);
+        }}
+      >
+        inc
+      </button>
       <p>counter : {counter}</p>
     </>
   );
