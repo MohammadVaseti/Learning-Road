@@ -15,6 +15,13 @@ const UpBox3 = () => {
       >
         inc
       </button>
+      <button
+        onClick={() => {
+          dispatch(counterSlice.actions.dec());
+        }}
+      >
+        dec
+      </button>
       <p>counter : {counter}</p>
     </>
   );

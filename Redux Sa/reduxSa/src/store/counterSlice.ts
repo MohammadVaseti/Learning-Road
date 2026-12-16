@@ -9,6 +9,9 @@ export const counterSlice = createSlice({
     inc: (state) => {
       state.value += 1;
     },
+    dec: (state) => {
+      state.value -= 1;
+    },
   },
 });
 
